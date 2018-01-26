@@ -18,8 +18,8 @@ In order for the ZCL Electrum wallet to operate on shielded transactions, the fo
 The zcash team developed a python testing framework for dissecting and reassembling zcash blocks.  I will be referring to the [mininode.py](https://github.com/zcash/zcash/blob/master/qa/rpc-tests/test_framework/mininode.py) file inside this framework.
 
 There are two basic sections to a block:
-[Block Header](https://github.com/zcash/zcash/blob/master/qa/rpc-tests/test_framework/mininode.py#L641) (1487 bytes)
-[Block Transactions](https://github.com/zcash/zcash/blob/master/qa/rpc-tests/test_framework/mininode.py#L731) (Variable bytes)
+* [Block Header](https://github.com/zcash/zcash/blob/master/qa/rpc-tests/test_framework/mininode.py#L641) (1487 bytes)
+* [Block Transactions](https://github.com/zcash/zcash/blob/master/qa/rpc-tests/test_framework/mininode.py#L731) (Variable bytes)
 
 We will omit block headers for now and skip to transactions.
 

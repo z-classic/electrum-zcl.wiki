@@ -2,6 +2,8 @@ We have forked [ElectrumX](https://github.com/BTCP-community/electrumx) in order
 
 In order to run the server, you need RPC access to a [Zclassic](https://github.com/z-classic/zclassic) full node on the same machine.
 
+You should set up a custom domain with an SSL cert for each server.
+
 # Setup
 1) Acquire a linux machine
 2) Download a conf file [here](https://github.com/z-classic/zclassic/releases/download/Config/zclassic.conf) and put it here ~/.zclassic/zclassic.conf (create the .zclassic folder if not present)

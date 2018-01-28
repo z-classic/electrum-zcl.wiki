@@ -18,5 +18,5 @@ You should set up a custom domain with an SSL cert for each server.
 11) Install electrumx [dependencies](https://github.com/BTCP-community/electrumx/blob/master/docs/HOWTO.rst)
 12) Run electrumx
 `
-COIN=Zclassic DB_DIRECTORY=/home/<user>/zcl_electrum_db DAEMON_URL=http://<this server url>:<rpc password in zclassic.conf file>@127.0.0.1:8232 HOST=0.0.0.0 SSL_PORT=50002 PEER_DISCOVERY=Off SSL_CERTFILE=<path to>/fullchain.pem SSL_KEYFILE=<path to>/privkey.pem BANDWIDTH_LIMIT=10000000 nohup ./electrumx_server.py &
+COIN=Zclassic DB_DIRECTORY=/home/<user>/zcl_electrum_db DAEMON_URL=http://<this server url>:<rpc password in zclassic.conf file>@127.0.0.1:8232 HOST=0.0.0.0 SSL_PORT=50002 PEER_DISCOVERY=Off SSL_CERTFILE=<path to>/fullchain.pem SSL_KEYFILE=<path to>/privkey.pem BANDWIDTH_LIMIT=10000000 DONATION_ADDRESS=t1gsePJZ6ojJYygj3PWMGJfojPUoMd5AVfU nohup ./electrumx_server.py &
 `
